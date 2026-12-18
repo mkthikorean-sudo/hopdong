@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+  <meta name="theme-color" content="#0c4fb3">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Hợp đồng đào tạo | HIKOREAN</title>
+  <meta property="og:site_name" content="HIKOREAN CONTRACT">
+  <meta property="og:title" content="Hợp đồng đào tạo | HIKOREAN">
+  <meta property="og:image" content="https://hikorean.edu.vn/contract/assets/images/banner_og.png">
+  <meta property="og:url" content="https://hikorean.edu.vn/contract">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="https://hikorean.edu.vn/contract/assets/images/icon.png" type="image/png">
+  <style>
+    :root {
+      --primary-orange: #fb870c;
+      --primary-blue: #0c4fb3;
+      --text-dark: #2c2c2c;
+      --text-muted: #555555;
+      --border-color: #d6d6d6;
+      --bg-light: #f9fafb;
+      --bg-orange-soft: #fff8f0;
+      --success-green: #28a745;
+      --error-red: #cf2e2e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--text-dark);
+      background-color: #f0f2f5;
+    }
+
+    #page {
+      max-width: 960px;
+      margin: 24px auto;
+      background: #ffffff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .wf-wrap {
+      padding: 24px 36px 36px;
+    }
+
+    .banner-link {
+      display: block;
+      margin-bottom: 20px;
+    }
+
+    .banner-link img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+
+    /* Header Table */
+    .contract-header-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    .contract-header-table td {
+      vertical-align: top;
+      text-align: center;
+      padding: 4px 8px;
+      border: none;
+    }
+
+    .contract-header-table p {
+      margin: 3px 0;
+      line-height: 1.4;
+      font-size: 14.5px;
+    }
+
+    .contract-title {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary-orange);
+      margin: 22px 0 14px;
+      letter-spacing: 0.5px;
+    }
+
+    .section-heading {
+      color: var(--primary-orange);
+      font-weight: 700;
+      font-size: 16.5px;
+      margin: 22px 0 10px;
+    }
+
+    .sub-heading {
+      color: var(--primary-orange);
+      font-weight: 700;
+      font-size: 15.5px;
+      margin: 14px 0 6px;
+    }
+
+    p {
+      margin: 8px 0;
+      text-align: justify;
+    }
+
+    ul.contract-list {
+      margin: 6px 0 10px 20px;
+      padding: 0;
+    }
+
+    ul.contract-list li {
+      margin-bottom: 5px;
+      text-align: justify;
+    }
+
+    /* Form Grid */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 14px 0 22px;
+    }
+
+    .gfield input[type="text"],
+    .gfield input[type="email"],
+    .gfield input[type="tel"],
+    .gfield input[type="number"],
+    .gfield textarea {
+      width: 100%;
+      padding: 11px 13px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #3f3f3f;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      font-family: inherit;
+    }
+
+    .gfield input::placeholder,
+    .gfield textarea::placeholder {
+      color: #848484;
+      font-weight: 600;
+    }
+
+    .gfield input:focus,
+    .gfield textarea:focus {
+      border-color: var(--primary-orange);
+      box-shadow: 0 0 0 3px rgba(251, 135, 12, 0.15);
+    }
+
+    /* Course Accordion Cards */
+    .course-group {
+      margin: 14px 0 22px;
+      border: none;
+      padding: 0;
+    }
+
+    .course-legend {
+      font-weight: 700;
+      color: var(--primary-orange);
+      font-size: 15.5px;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .course-item {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      background: #ffffff;
+      overflow: hidden;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .course-item.active {
+      border-color: var(--primary-orange);
+      box-shadow: 0 2px 10px rgba(251, 135, 12, 0.12);
+    }
+
+    .course-header {
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      cursor: pointer;
+      user-select: none;
+      background: var(--bg-light);
+      transition: background-color 0.2s;
+    }
+
+    .course-item.active .course-header {
+      background: var(--bg-orange-soft);
+    }
+
+    .course-header:hover {
+      background: var(--bg-orange-soft);
+    }
+
+    .course-header input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin: 0 12px 0 0;
+      accent-color: var(--primary-orange);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .course-title-text {
+      font-weight: 700;
+      color: var(--primary-orange);
+      font-size: 15.5px;
+      flex: 1;
+    }
+
+    .course-arrow {
+      font-size: 12px;
+      color: #888;
+      transition: transform 0.25s ease;
+    }
+
+    .course-item.active .course-arrow {
+      transform: rotate(180deg);
+      color: var(--primary-orange);
+    }
+
+    .course-detail {
+      display: none;
+      padding: 12px 18px 16px 47px;
+      border-top: 1px solid #f1e4d4;
+      background: #ffffff;
+    }
+
+    .course-item.active .course-detail {
+      display: block;
+    }
+
+    .course-detail p {
+      margin: 5px 0;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    /* Radio Payment Options */
+    .payment-options {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin: 10px 0 14px;
+    }
+
+    .payment-option {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 15.5px;
+    }
+
+    .payment-option input[type="radio"] {
+      width: 18px;
+      height: 18px;
+      margin-right: 8px;
+      accent-color: var(--primary-orange);
+      cursor: pointer;
+    }
+
+    .bank-box {
+      background: var(--bg-light);
+      border-left: 4px solid var(--primary-orange);
+      padding: 12px 16px;
+      border-radius: 0 6px 6px 0;
+      margin: 10px 0 14px;
+    }
+
+    .bank-box p {
+      margin: 4px 0;
+    }
+
+    /* Signature Area */
+    .d-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      margin-top: 32px;
+      flex-wrap: wrap;
+    }
+
+    .sig-col {
+      flex: 1;
+      min-width: 280px;
+      text-align: center;
+    }
+
+    .sig-label {
+      font-weight: 700;
+      color: var(--primary-orange);
+      font-size: 16px;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .sig-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .sig-pad-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      height: 180px;
+      margin: 0 auto;
+      border: 1.5px dashed #0054a5;
+      background-color: #ffffff;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    #signature-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: crosshair;
+      touch-action: none;
+    }
+
+    #signature-viewer {
+      display: none;
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #img-signature-preview {
+      max-width: 100%;
+      max-height: 100%;
+    }
+
+    .sig-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 400px;
+      margin: 8px auto 0;
+    }
+
+    #input_status {
+      color: var(--primary-blue);
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      padding: 4px 10px;
+      border: 1px solid var(--primary-blue);
+      border-radius: 4px;
+      background: #eef4fc;
+      user-select: none;
+    }
+
+    #input_status:hover {
+      background: #dce8fa;
+    }
+
+    #input_resetbutton {
+      cursor: pointer;
+      height: 26px;
+      width: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    #input_resetbutton img {
+      height: 24px;
+      width: 24px;
+    }
+
+    .ben-b-sig img {
+      max-width: 280px;
+      width: 100%;
+      height: auto;
+      margin-top: 12px;
+    }
+
+    /* Submit Button & Messages */
+    .gform_footer {
+      text-align: center;
+      margin-top: 32px;
+    }
+
+    .gform_button {
+      display: inline-block;
+      background-color: var(--primary-orange);
+      color: #ffffff;
+      font-size: 16.5px;
+      font-weight: 700;
+      padding: 14px 40px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.2s, transform 0.1s;
+    }
+
+    .gform_button:hover {
+      background-color: #e07606;
+    }
+
+    .gform_button:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+
+    .validation-box {
+      display: none;
+      max-width: 560px;
+      margin: 16px auto 0;
+      padding: 12px 18px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    #gform_validation_container_error {
+      border: 1.5px solid var(--error-red);
+      background: #fff5f5;
+      color: var(--error-red);
+    }
+
+    #gform_validation_container_completed {
+      border: 1.5px solid var(--success-green);
+      background: #f2fbf4;
+      color: var(--success-green);
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #eeeeee;
+    }
+
+    /* Footer */
+    #bottom-bar {
+      background: #1a2230;
+      color: #cfd8e3;
+      padding: 18px 36px;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+
+    #bottom-bar a {
+      color: var(--primary-orange);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      #page {
+        margin: 0;
+        border-radius: 0;
+      }
+
+      .wf-wrap {
+        padding: 18px 16px 28px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .contract-header-table,
+      .contract-header-table tbody,
+      .contract-header-table tr,
+      .contract-header-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .contract-header-table td {
+        margin-bottom: 10px;
+      }
+
+      .course-detail {
+        padding: 12px 14px 14px 18px;
+      }
+
+      #bottom-bar {
+        padding: 16px;
+      }
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #fff;
+      }
+      #page {
+        box-shadow: none;
+        margin: 0;
+        max-width: 100%;
+      }
+      .gform_footer,
+      .sig-toolbar,
+      .course-arrow {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="page">
+    <div class="wf-wrap">
+      <a href="https://hikorean.edu.vn/" class="banner-link">
+        <img src="assets/images/banner.jpg" alt="HIKOREAN" width="100%">
+      </a>
+
+      <form method="post" enctype="multipart/form-data" id="gform_75" action="register.php" novalidate>
+        <!-- Quốc hiệu / Tiêu ngữ -->
+        <table class="contract-header-table">
+          <tbody>
+            <tr>
+              <td style="width: 52%;">
+                <p><strong>CÔNG TY TNHH ĐÀO TẠO VÀ PHÁT TRIỂN NHÂN LỰC HIKOREAN</strong></p>
+                <p><strong>MST: 0108820897</strong></p>
+                <p><strong>-------------</strong></p>
+                <p>Mã hợp đồng: …….. / HĐ-ĐT</p>
+              </td>
+              <td style="width: 48%;">
+                <p><strong>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</strong></p>
+                <p><strong>Độc lập - Tự do - Hạnh phúc</strong></p>
+                <p><strong>-------------</strong></p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h1 class="contract-title">HỢP ĐỒNG ĐÀO TẠO</h1>
+
+        <p>Hôm nay, ngày 03/12/2026, tại văn phòng Công ty TNHH Đào tạo và Phát triển nhân lực Hikorean.</p>
+        <p>Chúng tôi gồm:</p>
+
+        <!-- BÊN A -->
+        <div class="section-heading">BÊN A: HỌC VIÊN</div>
+        <div class="form-grid">
+          <div class="gfield">
+            <input name="input_3" id="input_75_3" type="text" placeholder="Họ và tên (*)" required>
+          </div>
+          <div class="gfield">
+            <input name="input_5" id="input_75_5" type="text" placeholder="Số điện thoại (*)" required>
+          </div>
+          <div class="gfield">
+            <input name="input_4" id="input_75_4" type="text" placeholder="Ngày sinh (*)" required>
+          </div>
+          <div class="gfield">
+            <input name="input_6" id="input_75_6" type="text" placeholder="Số CMND / CCCD (*)" required>
+          </div>
+          <div class="gfield">
+            <input name="input_7" id="input_75_7" type="text" placeholder="Ngày cấp (*)" required>
+          </div>
+          <div class="gfield">
+            <input name="input_13" id="input_75_13" type="text" placeholder="Nơi cấp (*)" required>
+          </div>
+          <div class="gfield">
+            <input name="input_9" id="input_75_9" type="text" placeholder="Trường / Nơi công tác (*)" required>
+          </div>
+          <div class="gfield">
+            <input name="input_11" id="input_75_11" type="text" placeholder="Facebook / Zalo">
+          </div>
+          <div class="gfield">
+            <input name="input_8" id="input_75_8" type="email" placeholder="Email (*)" required>
+          </div>
+          <div class="gfield">
+            <input name="input_90" id="input_75_90" type="text" placeholder="Học phí đã đóng">
+          </div>
+          <div class="gfield">
+            <input name="input_91" id="input_75_91" type="text" placeholder="Phí giáo trình (nếu có)">
+          </div>
+        </div>
+
+        <!-- BÊN B -->
+        <div class="section-heading">BÊN B: CÔNG TY TNHH ĐÀO TẠO VÀ PHÁT TRIỂN NHÂN LỰC HIKOREAN</div>
+        <p>Họ tên: <strong>Nguyễn Thị Phương Thuý</strong></p>
+        <p>Chức vụ: <strong>Giám đốc</strong></p>
+        <p>Trụ sở chính: <strong>Số 3i4, ngõ 114 Trung Kính, Yên Hoà, Cầu Giấy, Hà Nội</strong></p>
+        <p>Số điện thoại: <strong>091 119 66 32</strong></p>
+        <p>Thỏa thuận ký kết hợp đồng đào tạo và cam kết làm đúng những điều sau đây:</p>
+
+        <!-- ĐIỀU 1 -->
+        <div class="section-heading">Điều 1: Nội dung đào tạo</div>
+        <div class="sub-heading">1.1. Nội dung chương trình đào tạo</div>
+        <p>Bên B cung cấp dịch vụ đào tạo tiếng Hàn cho Bên A theo chương trình khóa học do Bên A lựa chọn dưới đây:</p>
+
+        <fieldset class="course-group">
+          <span class="course-legend">Học viên tick chọn khóa học đã đăng ký để xem chi tiết:</span>
+
+          <!-- A -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="A. Lớp Sơ cấp 1">
+              <span class="course-title-text">A. Lớp Sơ cấp 1</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 25 buổi; thời lượng: 02 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Giáo trình:</strong> Funfun Korean – Quyển 1 của Đại học Korea; kèm bộ Quizlet từ vựng, ngữ pháp và video bài học. Bên B cung cấp giáo trình bản mềm; phí giáo trình bản cứng (01 bộ SGK và SBT): 150.000 đồng.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Làm quen bảng chữ cái Hangeul, kiến thức tiếng Hàn cơ bản và thực hành 04 kỹ năng Nghe – Nói – Đọc – Viết; hướng đến trình độ tương đương TOPIK 1, khoảng 350 từ vựng và 50 cấu trúc ngữ pháp.</p>
+            </div>
+          </div>
+
+          <!-- B -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="B. Lớp Sơ cấp 2">
+              <span class="course-title-text">B. Lớp Sơ cấp 2</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 23 buổi; thời lượng: 02 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Giáo trình:</strong> Funfun Korean – Quyển 2 của Đại học Korea; kèm bộ Quizlet từ vựng, ngữ pháp và video bài học. Bên B cung cấp giáo trình bản mềm; phí giáo trình bản cứng (01 bộ SGK và SBT): 150.000 đồng.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Củng cố nền tảng tiếng Hàn, phát triển từ vựng, ngữ pháp và thực hành 04 kỹ năng; hướng đến trình độ tương đương TOPIK 2, khoảng 800–850 từ vựng và 110 cấu trúc ngữ pháp cơ bản.</p>
+            </div>
+          </div>
+
+          <!-- C -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="C. Lớp Trung cấp 1">
+              <span class="course-title-text">C. Lớp Trung cấp 1</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 22 buổi; thời lượng: 02 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Giáo trình:</strong> Funfun Korean – Quyển 4 của Đại học Korea; kèm Quizlet từ vựng, ngữ pháp và video bài học. Bên B cung cấp giáo trình bản mềm; phí giáo trình bản cứng (01 bộ SGK và SBT): 150.000 đồng.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Phát triển kiến thức tiếng Hàn trung cấp, thực hành 04 kỹ năng Nghe – Nói – Đọc – Viết; hướng đến trình độ tương đương TOPIK 3.</p>
+            </div>
+          </div>
+
+          <!-- D -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="D. Lớp Trung cấp 2">
+              <span class="course-title-text">D. Lớp Trung cấp 2</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 23 buổi; thời lượng: 02 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Giáo trình:</strong> Funfun Korean – Quyển 4 của Đại học Korea; kèm Quizlet từ vựng, ngữ pháp và video bài học. Bên B cung cấp giáo trình bản mềm; phí giáo trình bản cứng (01 bộ SGK và SBT): 150.000 đồng.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Phát triển kiến thức tiếng Hàn trung cấp, thực hành 04 kỹ năng Nghe – Nói – Đọc – Viết; hướng đến trình độ tương đương TOPIK 4.</p>
+            </div>
+          </div>
+
+          <!-- E -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="E. Lớp Nền tảng Sơ cấp">
+              <span class="course-title-text">E. Lớp Nền tảng Sơ cấp</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 48 buổi; thời lượng: 02 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Giáo trình:</strong> Funfun Korean – Quyển 1 và 2 của Đại học Korea; kèm Quizlet từ vựng, ngữ pháp và video bài học. Giáo trình bản mềm và phí giáo trình: Miễn phí.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Đào tạo kiến thức tiếng Hàn từ cơ bản, thực hành 04 kỹ năng Nghe – Nói – Đọc – Viết; hướng đến trình độ tương đương TOPIK 1–2, khoảng 800–850 từ vựng và 110 cấu trúc ngữ pháp cơ bản.</p>
+            </div>
+          </div>
+
+          <!-- F -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="F. Lớp Nền tảng Trung cấp">
+              <span class="course-title-text">F. Lớp Nền tảng Trung cấp</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 45 buổi; thời lượng: 02 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Giáo trình:</strong> Funfun Korean – Quyển 3 và 4 của Đại học Korea; kèm Quizlet từ vựng, ngữ pháp và video bài học. Giáo trình bản mềm và phí giáo trình: Miễn phí.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Phát triển từ vựng, ngữ pháp trung cấp và thực hành 04 kỹ năng; hướng đến trình độ tương đương TOPIK 3–4, khoảng 2.000 từ vựng trở lên và 140 cấu trúc ngữ pháp trung cấp.</p>
+            </div>
+          </div>
+
+          <!-- G -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="G. Lớp Luyện thi TOPIK 2">
+              <span class="course-title-text">G. Lớp Luyện thi TOPIK 2</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 10 buổi; thời lượng: 01 giờ 30 phút/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến và trực tiếp.</p>
+              <p>- <strong>Tài liệu:</strong> Bộ đề ôn luyện dựa trên các đề thi TOPIK được công khai.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Củng cố ngữ pháp, luyện tập kỹ năng Nghe – Đọc, luyện đề và thi thử; hướng đến mục tiêu đạt TOPIK 2.</p>
+            </div>
+          </div>
+
+          <!-- H -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="H. Lớp Luyện thi TOPIK 3–4">
+              <span class="course-title-text">H. Lớp Luyện thi TOPIK 3–4</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 36 buổi; thời lượng: 02 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Tài liệu:</strong> Bộ tài liệu từ vựng và luyện đề theo từng kỹ năng do Bên B biên soạn, bám sát các đề thi TOPIK được công khai.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Củng cố ngữ pháp, luyện Nghe – Đọc, đào tạo chuyên sâu kỹ năng Viết và thi thử; hướng đến mục tiêu đạt TOPIK 3 hoặc TOPIK 4.</p>
+            </div>
+          </div>
+
+          <!-- I -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="I. Lớp Luyện Biên – Phiên dịch">
+              <span class="course-title-text">I. Lớp Luyện Biên – Phiên dịch</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi và thời lượng:</strong> Theo chương trình được hai bên thống nhất.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến.</p>
+              <p>- <strong>Tài liệu:</strong> Kho tài liệu biên – phiên dịch bản mềm do Bên B cung cấp.</p>
+              <p>- <strong>Nội dung đào tạo:</strong> 30% kỹ năng phiên dịch và ghi chú; 40% phiên dịch thương mại, doanh nghiệp, giao thương và xuất nhập khẩu; 30% phiên dịch hội nghị, diễn văn, phát biểu và dẫn chương trình. Kết hợp thực hành tình huống thực tế và hướng dẫn phương pháp tự luyện tập.</p>
+            </div>
+          </div>
+
+          <!-- J -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="J. Lớp Tiếng Hàn trẻ em">
+              <span class="course-title-text">J. Lớp Tiếng Hàn trẻ em</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 30 buổi; thời lượng: 01 giờ 30 phút/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Giáo trình:</strong> Matchum – 맞춤 한국어 và giáo án do Bên B xây dựng.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Rèn luyện 04 kỹ năng Nghe – Nói – Đọc – Viết theo phương pháp Fillped Learning; phát triển bảng chữ cái Hangeul, từ vựng, ngữ pháp và giao tiếp phù hợp với độ tuổi, làm nền tảng học lên cấp độ cao hơn hoặc tham gia các kỳ thi đánh giá năng lực tiếng Hàn dành cho trẻ em.</p>
+            </div>
+          </div>
+
+          <!-- K -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="K. Lớp Matchum – Giao tiếp luyện phản xạ">
+              <span class="course-title-text">K. Lớp Matchum – Giao tiếp luyện phản xạ</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 25 buổi (bao gồm 01 buổi Kick-off); thời lượng: 01 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến.</p>
+              <p>- <strong>Giáo trình:</strong> Giáo án độc quyền Hi Korean.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Luyện phát âm, phản xạ và giao tiếp theo tình huống thực tế; áp dụng mô hình 02 giáo viên Việt Nam – Hàn Quốc đồng hành, phương pháp 6 Lõi và Chunking. Level 1 dành cho học viên hoàn thành Sơ cấp 1; Level 2 dành cho học viên hoàn thành Sơ cấp 2. Mục tiêu nâng cao khả năng phản xạ và tự tin giao tiếp tiếng Hàn.</p>
+            </div>
+          </div>
+
+          <!-- L -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="L. Lớp Tiếng Hàn Công sở">
+              <span class="course-title-text">L. Lớp Tiếng Hàn Công sở</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> 22 buổi; thời lượng: 01 giờ/buổi.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến.</p>
+              <p>- <strong>Giáo trình và tài liệu:</strong> PRO BUSINESS KOREAN 1, video ngữ pháp, E-book văn hóa công sở Hàn Quốc và Flashcard từ vựng.</p>
+              <p>- <strong>Nội dung và mục tiêu:</strong> Rèn luyện phát âm, phản xạ giao tiếp, cung cấp từ vựng và văn phong chuyên ngành; thực hành các tình huống công việc và giao tiếp trong môi trường doanh nghiệp Hàn Quốc.</p>
+            </div>
+          </div>
+
+          <!-- M -->
+          <div class="course-item">
+            <label class="course-header">
+              <input class="gfield-choice-input" name="input_choose[]" type="checkbox" value="M. Lớp Tiếng Hàn 1-1">
+              <span class="course-title-text">M. Lớp Tiếng Hàn 1-1</span>
+              <span class="course-arrow">&#9660;</span>
+            </label>
+            <div class="course-detail">
+              <p>- <strong>Số buổi:</strong> tùy thuộc vào chương trình bên A đăng ký.</p>
+              <p>- <strong>Hình thức:</strong> Trực tuyến hoặc trực tiếp.</p>
+              <p>- <strong>Chương trình và tài liệu:</strong> Theo nhu cầu đăng ký của Bên A, thuộc các cấp độ Sơ cấp 1, Sơ cấp 2, Trung cấp 1, Trung cấp 2 hoặc Matchum; tài liệu tương ứng do Bên B cung cấp.</p>
+              <p>- <strong>Nội dung đào tạo:</strong> Xây dựng lộ trình cá nhân hóa theo trình độ và nhu cầu học viên; tập trung thực hành 04 kỹ năng Nghe – Nói – Đọc – Viết.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- 1.2. Hình thức thanh toán -->
+        <div class="sub-heading">1.2. Hình thức thanh toán học phí *</div>
+        <p>Học phí của khóa học được xác định theo chương trình đăng ký và chính sách ưu đãi của Bên B tại thời điểm đăng ký. Thông tin thanh toán cụ thể được hai bên xác nhận trước khi thực hiện thanh toán.</p>
+        <p>Bên A thực hiện thanh toán theo một trong các phương thức sau:</p>
+
+        <div class="payment-options">
+          <label class="payment-option">
+            <input name="input_40" type="radio" value="1" checked> Thanh toán trực tiếp
+          </label>
+          <label class="payment-option">
+            <input name="input_40" type="radio" value="2"> Thanh toán chuyển khoản
+          </label>
+        </div>
+
+        <p>- <strong>Thanh toán trực tiếp:</strong> Tại địa điểm giao dịch hoặc theo hướng dẫn thanh toán chính thức của Bên B.</p>
+        <p>- <strong>Thanh toán chuyển khoản:</strong> Vào tài khoản ngân hàng chính thức của Bên B theo thông tin dưới đây:</p>
+        <div class="bank-box">
+          <p><strong>Tên tài khoản:</strong> CÔNG TY TNHH ĐÀO TẠO VÀ PHÁT TRIỂN NHÂN LỰC HIKOREAN.</p>
+          <p><strong>Số tài khoản:</strong> 700-021707847.</p>
+          <p><strong>Ngân hàng:</strong> Ngân hàng Shinhan Việt Nam – Chi nhánh Mỹ Đình.</p>
+          <p><strong>Nội dung chuyển khoản:</strong> Theo hướng dẫn của bên B.</p>
+        </div>
+
+        <div class="sub-heading">Lưu ý:</div>
+        <ul class="contract-list">
+          <li>Bên A chỉ thực hiện thanh toán trực tiếp theo hướng dẫn chính thức của Bên B hoặc chuyển khoản vào tài khoản ngân hàng được nêu tại Điều này.</li>
+          <li>Bên B không ủy quyền cho nhân viên, quản lý hoặc cá nhân trung gian khác tự ý tiếp nhận học phí vào tài khoản cá nhân. Mọi thay đổi về thông tin thanh toán phải được Bên B thông báo và xác nhận qua kênh liên hệ chính thức.</li>
+          <li>Bên A có trách nhiệm lưu giữ chứng từ thanh toán để đối chiếu khi cần thiết. Bên B có trách nhiệm xác nhận khoản thanh toán sau khi nhận được tiền.</li>
+        </ul>
+
+        <!-- ĐIỀU 2 -->
+        <div class="section-heading">ĐIỀU 2. QUYỀN VÀ NGHĨA VỤ CỦA BÊN B</div>
+        <div class="sub-heading">2.1. Nghĩa vụ</div>
+        <ul class="contract-list">
+          <li>Hướng dẫn, hỗ trợ và theo dõi quá trình học tập của Bên A.</li>
+          <li>Cung cấp tài liệu học tập theo chương trình đăng ký và chứng chỉ (nếu có) khi Bên A đáp ứng đủ điều kiện cấp chứng chỉ.</li>
+          <li>Đảm bảo các điều kiện tổ chức đào tạo theo chương trình đã thỏa thuận; tiếp nhận, giải đáp thắc mắc và hỗ trợ Bên A trong phạm vi khóa học.</li>
+          <li>Trường hợp giáo viên vi phạm một trong các nội dung sau:
+            <br>+ Tự ý nghỉ dạy mà không thông báo trước cho học viên.
+            <br>+ Giảng dạy không đúng giáo trình hoặc lộ trình đào tạo đã thống nhất.
+            <br>Bên B có trách nhiệm xem xét xử lý và đảm bảo tình trạng không lặp lại. Trong trường hợp bên A có yêu cầu thay thế giáo viên, Bên B sẽ xử lý trong thời hạn tối đa 14 ngày kể từ ngày tiếp nhận thông báo của Bên A.
+          </li>
+        </ul>
+
+        <div class="sub-heading">2.2. Quyền hạn</div>
+        <div class="sub-heading">2.2.1. Kỷ luật</div>
+        <p>Bên B có quyền điều chuyển lớp, thay đổi hình thức tổ chức học, tạm hoãn hoặc chấm dứt việc đào tạo đối với Bên A trong các trường hợp sau:</p>
+        <ul class="contract-list">
+          <li>Tự ý nghỉ học hoặc đi muộn quá 05 buổi không có phép hoặc lý do chính đáng.</li>
+          <li>Vi phạm nội quy lớp học quá 03 lần, bao gồm: không bật camera, tự ý bật micro, thiếu tập trung trong giờ học, không hoàn thành bài tập hoặc có thái độ thiếu tôn trọng giáo viên.</li>
+          <li>Không hoàn thành nghĩa vụ thanh toán học phí theo quy định.</li>
+          <li>Các trường hợp khác được đánh giá là vi phạm nghiêm trọng nội quy hoặc đạo đức lớp học.</li>
+        </ul>
+
+        <div class="sub-heading">2.2.2. Hoàn trả học phí</div>
+        <p>Bên A được xem xét hoàn trả học phí trong 03 buổi học đầu tiên của khóa học đối với các trường hợp sau:</p>
+        <ul class="contract-list">
+          <li>Không hài lòng với chất lượng giảng dạy của giáo viên, có dẫn chứng cụ thể để phản ánh với Bên B và giáo viên không có sự thay đổi trong buổi học tiếp theo.</li>
+          <li>Nội dung hoặc phương pháp giảng dạy thực tế không đúng với chương trình đã được Bên B tư vấn.</li>
+        </ul>
+        <p>Đối với khóa học 1-1, nhóm nhỏ và các trường hợp khác ngoài hai trường hợp nêu trên, Bên A không được hoàn trả học phí dưới bất kỳ hình thức nào.</p>
+
+        <!-- ĐIỀU 3 -->
+        <div class="section-heading">ĐIỀU 3. QUYỀN VÀ NGHĨA VỤ CỦA BÊN A</div>
+        <div class="sub-heading">3.1. Quyền lợi</div>
+        <ul class="contract-list">
+          <li>Được tham gia đầy đủ chương trình đào tạo đã đăng ký và các hoạt động trải nghiệm, câu lạc bộ, hoạt động bổ trợ khác do Bên B tổ chức.</li>
+          <li>Trường hợp Bên B dự kiến không thể tổ chức khai giảng vì lý do khách quan, hai bên có trách nhiệm trao đổi và thống nhất lịch học phù hợp. Bên B phải thông báo lịch khai giảng cho Bên A ít nhất 07 ngày trước ngày khai giảng.</li>
+          <li>Nếu hai bên không thống nhất được lịch học, Bên A có quyền lựa chọn một trong các phương án sau mà không phát sinh phí: Bảo lưu khóa học; Chuyển cơ sở học; Chuyển đổi hình thức đào tạo (trực tuyến/trực tiếp).</li>
+          <li>Trường hợp sau 03 lần trao đổi, thống nhất lịch học nhưng Bên B vẫn không thể bố trí lớp cho Bên A, Bên B có trách nhiệm xử lý quyền lợi của Bên A hoặc hoàn trả toàn bộ số tiền Bên A đã thanh toán.</li>
+          <li>Được hỗ trợ, giải đáp thắc mắc thông qua các kênh liên hệ chính thức của Bên B: Hotline: <strong>088 606 73 69</strong> | Email: <strong>cskh01.hikorean@gmail.com</strong>.</li>
+          <li>Các ý kiến đóng góp, phản ánh của Bên A được Bên B tiếp nhận và phản hồi trong thời hạn tối đa 07 ngày. Bên A có trách nhiệm chủ động liên hệ với Bên B khi phát sinh vấn đề trong quá trình học tập; trường hợp không phản ánh hoặc liên hệ để được hỗ trợ, Bên A tự chịu trách nhiệm về kết quả học tập của mình.</li>
+        </ul>
+
+        <div class="sub-heading">3.2. Nghĩa vụ</div>
+        <div class="sub-heading">3.2.1. Hoàn thành học phí</div>
+        <ul class="contract-list">
+          <li>Tùy từng thời điểm, Bên B triển khai các chương trình ưu đãi học phí. Bên A được giữ mức ưu đãi tại thời điểm đăng ký bằng cách đặt cọc tối thiểu 1.000.000 đồng/khóa học.</li>
+          <li>Bên A có trách nhiệm hoàn thành 100% học phí trước ngày khai giảng ít nhất 07 ngày, trừ trường hợp được Bên B xác nhận đồng ý thời hạn thanh toán khác.</li>
+          <li>Trường hợp không hoàn thành học phí đúng thời hạn, Bên A không được áp dụng mức học phí ưu đãi đã đăng ký, không được xếp lớp và không được hoàn lại khoản tiền đã đóng. Khi tham gia khóa học vào thời điểm khác, Bên A áp dụng mức học phí và chương trình ưu đãi đang có hiệu lực tại thời điểm đó (nếu có).</li>
+          <li>Trường hợp Bên A không hoàn thành nghĩa vụ thanh toán, khoản học phí đã đóng được tính cho khóa học đã đăng ký. Nếu có nhu cầu tham gia khóa học tiếp theo, Bên A phải thanh toán theo mức học phí niêm yết tại thời điểm đăng ký.</li>
+        </ul>
+
+        <div class="sub-heading">3.2.2. Nội quy khóa học</div>
+        <p>Để đảm bảo chất lượng đào tạo, Bên A có trách nhiệm thực hiện các quy định sau:</p>
+        <p><strong>a. Tuân thủ lộ trình và nội quy học tập</strong></p>
+        <ul class="contract-list">
+          <li>Tham gia học tập xuyên suốt lộ trình khóa học đã đăng ký. Trường hợp quá trình học bị gián đoạn do lý do cá nhân, Bên B không chịu trách nhiệm về kết quả học tập bị ảnh hưởng bởi việc gián đoạn này.</li>
+          <li>Tuân thủ văn hóa và nội quy lớp học, tôn trọng giáo viên và các thành viên khác. Trường hợp không tuân thủ, Bên B có quyền đơn phương chấm dứt khóa học theo quy định tại Điều 2.2.1.</li>
+          <li>Đối với lớp học trực tuyến, Bên A phải bật camera trong quá trình học. Nếu đã được nhắc nhở quá 03 lần nhưng vẫn không thực hiện, giáo viên có quyền yêu cầu Bên A rời khỏi lớp trong buổi học đó.</li>
+        </ul>
+
+        <p><strong>b. Quy định nghỉ học đối với lớp 1-1 và nhóm nhỏ</strong></p>
+        <p>Bên A được nghỉ có phép tối đa 10% tổng số buổi học của khóa học đã đăng ký, với các điều kiện sau:</p>
+        <ul class="contract-list">
+          <li>Thông báo nghỉ học ít nhất 24 giờ trước giờ học đã lên lịch thông qua tin nhắn hoặc email.</li>
+          <li>Việc xin nghỉ chỉ có hiệu lực khi được Bên B xác nhận bằng văn bản, tin nhắn, email hoặc hình thức điện tử khác.</li>
+          <li>Trường hợp hủy hoặc thay đổi buổi học dưới 24 giờ trước giờ học hoặc vắng mặt không thông báo, buổi học được tính là đã sử dụng và không được học bù hoặc hoàn trả học phí.</li>
+          <li>Bên B có quyền từ chối yêu cầu học bù nếu vượt quá số buổi nghỉ có phép hoặc không đáp ứng điều kiện thông báo trước.</li>
+          <li>Chính sách bảo lưu, học lại và chuyển lớp tại Điều 3.2.3 không áp dụng đối với khóa học 1-1 và nhóm nhỏ.</li>
+        </ul>
+
+        <p><strong>c. Thực hiện phương pháp và yêu cầu học tập</strong></p>
+        <ul class="contract-list">
+          <li>Đối với lớp Thực hành tiếng (Nền tảng Sơ cấp/Trung cấp): Bên A có trách nhiệm hoàn thành bài tập về nhà, xem video bài giảng ít nhất 01 lần trước buổi học và gửi bài tập theo yêu cầu lên nhóm lớp.</li>
+          <li>Hoàn thành các nghĩa vụ học tập và tham gia bài kiểm tra đầu ra để đánh giá năng lực.</li>
+          <li>Đối với lớp luyện thi TOPIK: Bên A có trách nhiệm hoàn thành đầy đủ bài tập theo yêu cầu của giáo viên.</li>
+        </ul>
+
+        <div class="sub-heading">3.2.3. Bảo lưu – Học lại – Chuyển lớp</div>
+        <p><strong>a. Chính sách bảo lưu</strong></p>
+        <ul class="contract-list">
+          <li>Trường hợp có công việc cá nhân hoặc lý do chính đáng cần tạm dừng học, Bên A phải thông báo và thực hiện thủ tục bảo lưu trực tiếp tại quầy lễ tân hoặc liên hệ trợ giảng sau khi được Phòng Quản lý chất lượng đào tạo của Bên B phê duyệt.</li>
+          <li>Bên A được bảo lưu tối đa 03 tháng nếu thực hiện thủ tục trước khi kết thúc 05 buổi học đầu tiên của khóa học. Thời gian bảo lưu được tính từ ngày Bên A thông báo và hoàn thành biểu mẫu bảo lưu của Bên B.</li>
+          <li>Việc bảo lưu chỉ có hiệu lực sau khi Bên A điền đầy đủ thông tin vào biểu mẫu theo quy định. Khi quay lại học, Bên A tham gia theo lịch do Bên B sắp xếp.</li>
+          <li>Hết thời hạn bảo lưu 03 tháng mà Bên A không quay lại học, quyền bảo lưu hết hiệu lực; Bên A không được học lại hoặc nhận lại học phí đã đóng. Nếu có nhu cầu tiếp tục học, Bên A phải đăng ký khóa học mới theo mức học phí hiện hành.</li>
+          <li>Trường hợp Bên A không tham gia lớp học nhưng tự học tại nhà thông qua video ghi hình (Record), học phí vẫn được tính theo khóa học đã đăng ký.</li>
+        </ul>
+
+        <p><strong>b. Chính sách học lại</strong></p>
+        <ul class="contract-list">
+          <li>Đối với chương trình Nền tảng Sơ cấp và Trung cấp: Bên A được giảm 50% học phí khi đăng ký học lại khóa học vừa hoàn thành ở cùng cấp độ.</li>
+          <li>Đối với các gói Cam kết TOPIK 2 hoặc TOPIK 4: Bên A được học lại miễn phí 01 lần trong lộ trình nếu đáp ứng đầy đủ các điều kiện: Có thái độ học tập tích cực; Số buổi nghỉ học không quá 05 buổi trong toàn khóa; Điểm kiểm tra đầu ra dưới 07 điểm.</li>
+          <li>Chính sách học lại miễn phí không áp dụng đối với các khóa ôn luyện thi và các trường hợp sau: Nghỉ học quá 05 buổi trong toàn khóa; Không tham gia đầy đủ các bài kiểm tra trong khóa học; Chỉ học qua video ghi hình (Record), không tham gia các buổi học trực tiếp theo lịch.</li>
+        </ul>
+
+        <p><strong>c. Chính sách chuyển lớp và chuyển nhượng khóa học</strong></p>
+        <ul class="contract-list">
+          <li><strong>Chuyển lớp:</strong> Bên A được phép chuyển sang lớp khác cùng khóa học trong 05 buổi học đầu tiên. Phí chuyển lớp là 500.000 đồng/lần.</li>
+          <li><strong>Chuyển nhượng khóa học:</strong> Bên A được chuyển nhượng học phí đã nộp cho người thân trực hệ trong gia đình có cùng trình độ, với điều kiện lớp học chưa khai giảng. Trường hợp người nhận chuyển nhượng không cùng trình độ, phải bổ sung phần chênh lệch học phí và các chi phí phát sinh (nếu có).</li>
+          <li>Việc chuyển nhượng phải đáp ứng các điều kiện sau:
+            <br>+ Có văn bản đề nghị chuyển nhượng, kèm chữ ký xác nhận của Bên A và người nhận chuyển nhượng, gửi đến Bên B trước khi khóa học bắt đầu.
+            <br>+ Chỉ được thực hiện sau khi có văn bản xác nhận đồng ý của Bên B.
+            <br>+ Người nhận chuyển nhượng phải đáp ứng điều kiện về trình độ theo đánh giá chuyên môn của Bên B.
+            <br>+ Việc chuyển nhượng chỉ áp dụng đối với phần học phí tương ứng với các buổi học chưa sử dụng và không bao gồm các ưu đãi, khuyến mại (nếu có).
+          </li>
+        </ul>
+
+        <!-- ĐIỀU 4 -->
+        <div class="section-heading">ĐIỀU 4. THỎA THUẬN NGOÀI HỢP ĐỒNG</div>
+        <p>Mọi quyền lợi, nghĩa vụ và thỏa thuận giữa hai bên phải được ghi nhận trong hợp đồng hoặc văn bản xác nhận có liên quan. Các cam kết, thống nhất hoặc trao đổi bằng lời nói ngoài hợp đồng không có giá trị làm căn cứ thực hiện.</p>
+
+        <!-- ĐIỀU 5 -->
+        <div class="section-heading">ĐIỀU 5. ĐIỀU KHOẢN CHUNG</div>
+        <div class="sub-heading">5.1. Điều khoản bất khả kháng</div>
+        <p>Theo Điều 156 Bộ luật Dân sự năm 2015, trong trường hợp xảy ra các sự kiện bất khả kháng như thiên tai, lũ lụt, hỏa hoạn, dịch bệnh..., hợp đồng được tạm ngừng thực hiện cho đến khi sự kiện bất khả kháng chấm dứt.</p>
+
+        <div class="sub-heading">5.2. Hiệu lực hợp đồng</div>
+        <ul class="contract-list">
+          <li>Hợp đồng có hiệu lực kể từ ngày ký và tự động thanh lý sau khi khóa học kết thúc.</li>
+          <li>Hợp đồng được lập thành 02 bản có giá trị pháp lý như nhau, mỗi bên giữ 01 bản.</li>
+        </ul>
+
+        <div class="sub-heading">5.3. Giải quyết tranh chấp</div>
+        <ul class="contract-list">
+          <li>Khi có thắc mắc hoặc yêu cầu liên quan đến hợp đồng và quá trình học tập, Bên A liên hệ Hotline hoặc văn phòng Hikorean tại chi nhánh đăng ký học để được tiếp nhận và giải đáp. Các trao đổi với tư vấn viên không được xem là căn cứ xác nhận thay đổi nội dung hợp đồng nếu không được Bên B xác nhận theo quy định.</li>
+          <li>Trong quá trình trao đổi và thực hiện hợp đồng, hai bên không được có hành vi bôi nhọ, nói xấu hoặc gây ảnh hưởng đến thương hiệu, uy tín và danh dự hợp pháp của bên còn lại. Trường hợp phát sinh vi phạm, các bên thực hiện giải quyết theo quy định pháp luật.</li>
+        </ul>
+
+        <!-- KHU VỰC KÝ TÊN -->
+        <div class="d-flex">
+          <div class="sig-col ben-b-sig">
+            <span class="sig-label">BÊN B<br>GIÁM ĐỐC</span>
+            <img src="assets/images/chuky.png" alt="Chữ ký Bên B">
+          </div>
+
+          <div class="sig-col">
+            <span class="sig-label">BÊN A (HỌC VIÊN) *</span>
+            <div class="sig-desc">Ký và ghi rõ họ tên</div>
+            <div class="sig-pad-wrap">
+              <canvas id="signature-canvas" width="400" height="180"></canvas>
+              <div id="signature-viewer">
+                <input type="hidden" name="input-signature" id="input-signature" value="">
+                <img id="img-signature-preview" alt="Chữ ký đã lưu">
+              </div>
+            </div>
+            <div class="sig-toolbar">
+              <div id="input_status">Save</div>
+              <button type="button" id="input_resetbutton" title="Xóa chữ ký">
+                <img src="assets/images/refresh.png" alt="Xóa chữ ký" onerror="this.style.display='none'; this.parentNode.innerText='Xóa';">
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- NÚT GỬI -->
+        <div class="gform_footer">
+          <button type="button" id="submit_button" class="gform_button">XÁC NHẬN VÀ GỬI</button>
+          <div class="validation-box" id="gform_validation_container_error">
+            <span id="error_message">Bạn vui lòng điền đầy đủ thông tin.</span>
+          </div>
+          <div class="validation-box" id="gform_validation_container_completed">
+            <span>Bạn đã đăng ký thành công, vui lòng check email.</span>
+          </div>
+        </div>
+      </form>
+
+      <div class="footer-note">
+        Trung tâm chỉ cam kết đầu ra cho các khoá theo gói combo, và học liền không nghỉ giữa chừng
+      </div>
+    </div>
+
+    <footer id="bottom-bar" role="contentinfo">
+      Copyright © 2022 - Bản quyền thuộc về <a href="https://hikorean.edu.vn/">HIKOREAN</a><br>
+      Công ty TNHH Đào tạo và Phát triển nhân lực Hikorean - Số ĐKKD 0108820897 do Sở KHĐT TP. Hà Nội cấp ngày 12/07/2019.
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Toggle chi tiết khóa học khi tick chọn
+      const checkboxes = document.querySelectorAll('.course-item input[type="checkbox"]');
+      checkboxes.forEach(function (cb) {
+        cb.addEventListener('change', function () {
+          const card = cb.closest('.course-item');
+          if (cb.checked) {
+            card.classList.add('active');
+          } else {
+            card.classList.remove('active');
+          }
+        });
+      });
+
+      // 2. Bộ vẽ chữ ký HTML5 Canvas (hoạt động cả offline lẫn online)
+      const canvas = document.getElementById('signature-canvas');
+      const ctx = canvas.getContext('2d');
+      const viewer = document.getElementById('signature-viewer');
+      const previewImg = document.getElementById('img-signature-preview');
+      const hiddenSig = document.getElementById('input-signature');
+      const statusBtn = document.getElementById('input_status');
+      const resetBtn = document.getElementById('input_resetbutton');
+
+      ctx.strokeStyle = '#0062b0';
+      ctx.lineWidth = 2.2;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      let drawing = false;
+      let hasDrawn = false;
+      let isLocked = false;
+
+      function getPos(e) {
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return {
+          x: (clientX - rect.left) * scaleX,
+          y: (clientY - rect.top) * scaleY
+        };
+      }
+
+      function startDraw(e) {
+        if (isLocked) return;
+        drawing = true;
+        const pos = getPos(e);
+        ctx.beginPath();
+        ctx.moveTo(pos.x, pos.y);
+      }
+
+      function moveDraw(e) {
+        if (!drawing || isLocked) return;
+        e.preventDefault();
+        const pos = getPos(e);
+        ctx.lineTo(pos.x, pos.y);
+        ctx.stroke();
+        hasDrawn = true;
+      }
+
+      function endDraw() {
+        drawing = false;
+      }
+
+      canvas.addEventListener('mousedown', startDraw);
+      canvas.addEventListener('mousemove', moveDraw);
+      window.addEventListener('mouseup', endDraw);
+
+      canvas.addEventListener('touchstart', startDraw, { passive: false });
+      canvas.addEventListener('touchmove', moveDraw, { passive: false });
+      window.addEventListener('touchend', endDraw);
+
+      resetBtn.addEventListener('click', function () {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        hasDrawn = false;
+        isLocked = false;
+        hiddenSig.value = '';
+        viewer.style.display = 'none';
+        statusBtn.textContent = 'Save';
+      });
+
+      statusBtn.addEventListener('click', function () {
+        if (!isLocked) {
+          if (!hasDrawn) {
+            showError('Vui lòng ký vào khung trước khi bấm Save!');
+            return;
+          }
+          const dataUrl = canvas.toDataURL('image/png');
+          previewImg.src = dataUrl;
+          hiddenSig.value = dataUrl;
+          viewer.style.display = 'flex';
+          statusBtn.textContent = 'Edit';
+          isLocked = true;
+          hideError();
+        } else {
+          viewer.style.display = 'none';
+          statusBtn.textContent = 'Save';
+          isLocked = false;
+        }
+      });
+
+      // 3. Xử lý kiểm tra và gửi dữ liệu về register.php
+      const errorBox = document.getElementById('gform_validation_container_error');
+      const errorMsg = document.getElementById('error_message');
+      const completedBox = document.getElementById('gform_validation_container_completed');
+      const submitBtn = document.getElementById('submit_button');
+
+      function showError(msg) {
+        errorMsg.textContent = msg;
+        errorBox.style.display = 'block';
+        completedBox.style.display = 'none';
+      }
+
+      function hideError() {
+        errorBox.style.display = 'none';
+      }
+
+      submitBtn.addEventListener('click', function () {
+        const name = document.getElementById('input_75_3').value.trim();
+        const phone = document.getElementById('input_75_5').value.trim();
+        const birthDate = document.getElementById('input_75_4').value.trim();
+        const cmtnd = document.getElementById('input_75_6').value.trim();
+        const cmtnd_date = document.getElementById('input_75_7').value.trim();
+        const cmtnd_place = document.getElementById('input_75_13').value.trim();
+        const company = document.getElementById('input_75_9').value.trim();
+        const facebook = document.getElementById('input_75_11').value.trim();
+        const email = document.getElementById('input_75_8').value.trim();
+        const paid_fee = document.getElementById('input_75_90').value.trim();
+        const textbox_fees = document.getElementById('input_75_91').value.trim();
+        const signature = hiddenSig.value || (hasDrawn ? canvas.toDataURL('image/png') : '');
+
+        const checkedNodes = document.querySelectorAll("input[name='input_choose[]']:checked");
+        const checkedValues = Array.from(checkedNodes).map(el => el.value);
+        const classChoose = checkedValues.length ? checkedValues.join(';') + ';' : '';
+
+        const thanhToanNode = document.querySelector('input[name="input_40"]:checked');
+        const thanh_toan = thanhToanNode ? thanhToanNode.value : '1';
+
+        if (!name || !phone || !birthDate || !cmtnd || !cmtnd_date || !cmtnd_place || !email) {
+          showError('Bạn vui lòng nhập đầy đủ thông tin!');
+          return;
+        }
+
+        if (checkedValues.length === 0) {
+          showError('Bạn chưa chọn lớp học!');
+          return;
+        }
+
+        if (!signature) {
+          showError('Bạn chưa điền chữ ký!');
+          return;
+        }
+
+        hideError();
+        submitBtn.disabled = true;
+
+        const formData = new URLSearchParams({
+          name,
+          phone,
+          birthDate,
+          cmtnd,
+          cmtnd_date,
+          cmtnd_place,
+          company,
+          facebook,
+          email,
+          message: '',
+          signature,
+          lop: classChoose,
+          htdt: '1',
+          thanh_toan,
+          paid_fee,
+          textbox_fees
+        });
+
+        fetch('register.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: formData.toString()
+        })
+          .then(function () {
+            completedBox.style.display = 'block';
+            setTimeout(function () {
+              location.reload();
+            }, 3000);
+          })
+          .catch(function () {
+            showError('Không thể kết nối tới máy chủ (chế độ xem trước offline hoặc lỗi mạng).');
+            submitBtn.disabled = false;
+          });
+      });
+    })();
+  </script>
+</body>
+</html>
